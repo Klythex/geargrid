@@ -1,0 +1,2606 @@
+{
+  "version": "1.0",
+  "currency": "EUR",
+  "language_primary": "en",
+  "products": [
+    {
+      "sku": "GG-001",
+      "slug": "2026-msi-raider-18-max-hx-gaming-laptop",
+      "name": "2026 MSI Raider 18 Max HX Gaming Laptop 18 Inch 4K Mini LED 120Hz IPS Screen Netbook Ultra 9-290HX 32GB 2TB RTX5080 Notebook PC",
+      "shortDescription": "2026 MSI Raider 18 Max HX Gaming Laptop 18 Inch 4K Mini LED 120Hz IPS Screen Netbook Ultra 9-290HX 32GB 2TB RTX5080 Note",
+      "description": "Recommended use: Learning, Business Use, Gaming, Design, Daily Entertainment. Keyboards: Touchpad, Backlit Keyboard, Numeric Keypad. Battery Capacity: 99.9Whr. Network: Bluetooth, LAN, WiFi. Expandable storage: Yes. Hard Drive Interface: M.2. Memory Type: DDR5. Thermal Design Power: 175W. Graphics Brand: NVIDIA. Graphic Type: Dedicated. Max Turbo Frequency: 5.5GHz. Base Frequency: 3.1GHz. Number of Cores: 24. Battery lifetime: up to 10-12 hours. Keyboard language: English. Keyboard backlit: Multicolor (RGB). Wireless: Wi-Fi 6 (802.11ax)",
+      "price": {
+        "amount": 614939,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-001/2.jpg",
+          "alt": "2026 MSI Raider 18 Max HX Gaming Laptop 18 Inch 4K Mini LED  - view 2"
+        },
+        {
+          "src": "/products/GG-001/3.jpg",
+          "alt": "2026 MSI Raider 18 Max HX Gaming Laptop 18 Inch 4K Mini LED  - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "options": [
+        {
+          "type": "Configuration",
+          "values": [
+            "32GB 2TB",
+            "64GB 2TB",
+            "64GB 4TB",
+            "96GB 4TB",
+            "Ultra 9-290HX Plus"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-001-32GB-2TB",
+          "options": {
+            "Configuration": "32GB 2TB"
+          },
+          "price": {
+            "amount": 614939,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-001-64GB-2TB",
+          "options": {
+            "Configuration": "64GB 2TB"
+          },
+          "price": {
+            "amount": 700539,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-001-64GB-4TB",
+          "options": {
+            "Configuration": "64GB 4TB"
+          },
+          "price": {
+            "amount": 730639,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-001-96GB-4TB",
+          "options": {
+            "Configuration": "96GB 4TB"
+          },
+          "price": {
+            "amount": 800039,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-001-ULTRA-9-290HX-PLUS",
+          "options": {
+            "Configuration": "Ultra 9-290HX Plus"
+          },
+          "price": {
+            "amount": 800039,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-002",
+      "slug": "2026-new-laptop-windows-11-intel-atom-x7",
+      "name": "2026 NEW Laptop Windows 11 Intel ATOM X7 A3950 12GB RAM 512GB 1TB SSD 1920*1080 Office Study Computer PC",
+      "shortDescription": "2026 NEW Laptop Windows 11 Intel ATOM X7 A3950 12GB RAM 512GB 1TB SSD 1920*1080 Office Study Computer PC",
+      "description": "Recommended use: Learning, Business Use, Design, Daily Entertainment. Keyboards: Touchpad. Battery Capacity: 5000mAh. Expandable storage: Yes. Hard Drive Interface: M.2. Memory Type: DDR4. Thermal Design Power: 15W. Graphics Brand: Intel. Graphic Type: Integrated. Number of Cores: 2. Battery lifetime: up to 4-6 hours. Keyboard language: English. CPU Brand/Model: Intel Atom E3950. Weight: 1.5-1.8Kg. Screen Refresh Rate: 90 Hz",
+      "price": {
+        "amount": 17667,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-002/1.png",
+          "alt": "2026 NEW Laptop Windows 11 Intel ATOM X7 A3950 12GB RAM 512G - view 1"
+        },
+        {
+          "src": "/products/GG-002/2.png",
+          "alt": "2026 NEW Laptop Windows 11 Intel ATOM X7 A3950 12GB RAM 512G - view 2"
+        },
+        {
+          "src": "/products/GG-002/3.jpg",
+          "alt": "2026 NEW Laptop Windows 11 Intel ATOM X7 A3950 12GB RAM 512G - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "options": [
+        {
+          "type": "Configuration",
+          "values": [
+            "12GB RAM 256GB SSD",
+            "12GB RAM 512GB SSD",
+            "12GB RAM 1TB SSD",
+            "12GB RAM 2TB SSD"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-002-12GB-RAM-256GB-SSD",
+          "options": {
+            "Configuration": "12GB RAM 256GB SSD"
+          },
+          "price": {
+            "amount": 17667,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-002-12GB-RAM-512GB-SSD",
+          "options": {
+            "Configuration": "12GB RAM 512GB SSD"
+          },
+          "price": {
+            "amount": 19439,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-002-12GB-RAM-1TB-SSD",
+          "options": {
+            "Configuration": "12GB RAM 1TB SSD"
+          },
+          "price": {
+            "amount": 21155,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-002-12GB-RAM-2TB-SSD",
+          "options": {
+            "Configuration": "12GB RAM 2TB SSD"
+          },
+          "price": {
+            "amount": 25618,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-003",
+      "slug": "15-6-windows-11-pro-laptops-intel-core",
+      "name": "15.6\" Windows 11 Pro Laptops Intel Core i9-10980HK 16GB RAM 1TB SSD Office Gamer Study notebook Computer PC",
+      "shortDescription": "15.6\" Windows 11 Pro Laptops Intel Core i9-10980HK 16GB RAM 1TB SSD Office Gamer Study notebook Computer PC",
+      "description": "Recommended use: Learning, Business Use, Gaming, Design, Daily Entertainment. Keyboards: Touchpad, Backlit Keyboard, Numeric Keypad. Battery Capacity: 5000mAh. Expandable storage: Yes. Memory Type: DDR4. Thermal Design Power: 15W. Graphics Brand: Intel. Graphic Type: Integrated. Max Turbo Frequency: 5.3GHz. Number of Cores: 8. Battery lifetime: up to 4-6 hours. Keyboard language: English. Keyboard backlit: monochrome. Wireless: Wi-Fi 5 (802.11ac). Weight: 1.8-2.0 KG. Screen Refresh Rate: 90 Hz",
+      "price": {
+        "amount": 36849,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-003/1.jpg",
+          "alt": "15.6\" Windows 11 Pro Laptops Intel Core i9-10980HK 16GB RAM 1TB SSD Office Gamer"
+        },
+        {
+          "src": "/products/GG-003/2.png",
+          "alt": "15.6\" Windows 11 Pro Laptops Intel Core i9-10980HK 16GB RAM  - view 2"
+        },
+        {
+          "src": "/products/GG-003/3.png",
+          "alt": "15.6\" Windows 11 Pro Laptops Intel Core i9-10980HK 16GB RAM  - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "options": [
+        {
+          "type": "Configuration",
+          "values": [
+            "16GB RAM 256GB SSD",
+            "16GB RAM 512GB SSD",
+            "16GB RAM 1TB SSD",
+            "16GB RAM 2TB SSD"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-003-16GB-RAM-256GB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 256GB SSD"
+          },
+          "price": {
+            "amount": 36849,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-003-16GB-RAM-512GB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 512GB SSD"
+          },
+          "price": {
+            "amount": 40877,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-003-16GB-RAM-1TB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 1TB SSD"
+          },
+          "price": {
+            "amount": 44889,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-003-16GB-RAM-2TB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 2TB SSD"
+          },
+          "price": {
+            "amount": 50249,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-004",
+      "slug": "soyo-s4-plus-gaming-mini-pc-amd-ryzen",
+      "name": "Soyo S4 Plus Gaming Mini PC AMD Ryzen 7 H255 24GB DDR5 RAM 512GB PCIe3.0 SSD Desktop Computer Dual 4K 120Hz Display WiFi6/BT5.2",
+      "shortDescription": "Soyo S4 Plus Gaming Mini PC AMD Ryzen 7 H255 24GB DDR5 RAM 512GB PCIe3.0 SSD Desktop Computer Dual 4K 120Hz Display WiFi",
+      "description": "Processor Main Frequency: Up to 4.9 GHz. Memory Capacity: 24GB. Hard Drive Capacity: 512GB. Model Number: S4 PLUS. Processor Brand: AMD. Processor Model: AMD Ryzen 7 H255. Type: Mini Desktop. Graphics Card Type: Integrated. Brand Name: SOYO. Material: ABS. Memory Type: LPDDR5",
+      "price": {
+        "amount": 50845,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-004/1.jpg",
+          "alt": "Soyo S4 Plus Gaming Mini PC AMD Ryzen 7 H255 24GB DDR5 RAM 512GB PCIe3.0 SSD Des"
+        },
+        {
+          "src": "/products/GG-004/2.jpg",
+          "alt": "Soyo S4 Plus Gaming Mini PC AMD Ryzen 7 H255 24GB DDR5 RAM 5 - view 2"
+        },
+        {
+          "src": "/products/GG-004/3.jpg",
+          "alt": "Soyo S4 Plus Gaming Mini PC AMD Ryzen 7 H255 24GB DDR5 RAM 5 - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-005",
+      "slug": "ninkear-n16-pro-laptop-16gb-1tb-12th-intel",
+      "name": "Ninkear N16 Pro Laptop 16GB 1TB 12th Intel Core i7-12700H 16\" 2.5K 120Hz Gaming Computer 63Wh Fingerprint Unlock Notebook",
+      "shortDescription": "Ninkear N16 Pro Laptop 16GB 1TB 12th Intel Core i7-12700H 16\" 2.5K 120Hz Gaming Computer 63Wh Fingerprint Unlock Noteboo",
+      "description": "Recommended use: Learning, Business Use, Gaming, Design, Daily Entertainment. Keyboards: Touchpad, Backlit Keyboard. Battery: 11.55V/5500mAh, 63.52Wh. Network: Bluetooth, WLAN, LAN, WiFi. Expandable storage: Yes. Hard Drive Interface: M.2. Memory Type: DDR4. Thermal Design Power: 45W. Graphics Brand: Intel. Graphic Type: Integrated. Number of Cores: 14. Battery lifetime: up to 4-6 hours. Keyboard language: English. Keyboard backlit: monochrome. Wireless: Wi-Fi 6 (802.11ax). Screen surface: Glossy",
+      "price": {
+        "amount": 60526,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-005/2.png",
+          "alt": "Ninkear N16 Pro Laptop 16GB 1TB 12th Intel Core i7-12700H 16 - view 2"
+        },
+        {
+          "src": "/products/GG-005/3.png",
+          "alt": "Ninkear N16 Pro Laptop 16GB 1TB 12th Intel Core i7-12700H 16 - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      }
+    },
+    {
+      "sku": "GG-006",
+      "slug": "bmax-b8-a-pro-mini-pc-with-amd",
+      "name": "BMAX B8 A Pro Mini PC with AMD Ryzen 7 8745HS, 16GB DDR5 RAM, 512GB NVMe SSD, Windows 11 Pro, Wi-Fi 6 and Bluetooth 5.2",
+      "shortDescription": "BMAX B8 A Pro Mini PC with AMD Ryzen 7 8745HS, 16GB DDR5 RAM, 512GB NVMe SSD, Windows 11 Pro, Wi-Fi 6 and Bluetooth 5.2",
+      "description": "Memory Capacity: 16 GB. Hard Drive Capacity: 512GB. Model Number: B8 A Pro. Processor Brand: AMD. Processor Model: AMD Ryzen 7 8745HS. Type: Mini PC. Graphics Card Type: Integrated. Brand Name: BMAX",
+      "price": {
+        "amount": 40312,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-006/2.png",
+          "alt": "BMAX B8 A Pro Mini PC with AMD Ryzen 7 8745HS, 16GB DDR5 RAM - view 2"
+        },
+        {
+          "src": "/products/GG-006/3.png",
+          "alt": "BMAX B8 A Pro Mini PC with AMD Ryzen 7 8745HS, 16GB DDR5 RAM - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "BMAX"
+    },
+    {
+      "sku": "GG-007",
+      "slug": "acemagic-rx16-laptop-16-fhd-gaming-laptop-amd",
+      "name": "Acemagic RX16 Laptop 16\" FHD Gaming Laptop AMD Ryzen 9 6900HX 16GB RAM 512GB SSD Windows 11 Pro Notebook Backlit KB WiFi6 BT5.2",
+      "shortDescription": "Acemagic RX16 Laptop 16\" FHD Gaming Laptop AMD Ryzen 9 6900HX 16GB RAM 512GB SSD Windows 11 Pro Notebook Backlit KB WiFi",
+      "description": "Recommended use: Learning, Business Use, Gaming, Design, Daily Entertainment. Keyboards: Touchpad, Backlit Keyboard, Numeric Keypad. Battery Capacity: 4400mAh. Expandable storage: Yes. Hard Drive Interface: M.2. Memory Type: DDR5. Thermal Design Power: 45W. Graphics Brand: AMD. Graphic Type: Integrated. Max Turbo Frequency: 4.9GHz. Number of Cores: 12. Keyboard language: English. Keyboard backlit: monochrome. Wireless: Wi-Fi 6 (802.11ax). CPU Brand/Model: AMD Ryzen 9 6900HX. Weight: 1.8-2.0 KG. Screen Refresh Rate: 60 Hz",
+      "price": {
+        "amount": 51361,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-007/1.jpg",
+          "alt": "Acemagic RX16 Laptop 16\" FHD Gaming Laptop AMD Ryzen 9 6900H - view 1"
+        },
+        {
+          "src": "/products/GG-007/2.jpg",
+          "alt": "Acemagic RX16 Laptop 16\" FHD Gaming Laptop AMD Ryzen 9 6900H - view 2"
+        },
+        {
+          "src": "/products/GG-007/3.jpg",
+          "alt": "Acemagic RX16 Laptop 16\" FHD Gaming Laptop AMD Ryzen 9 6900H - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      }
+    },
+    {
+      "sku": "GG-008",
+      "slug": "acemagic-k1-mini-pc-amd-ryzen-embedded-r2544",
+      "name": "ACEMAGIC K1 Mini PC AMD Ryzen Embedded R2544 Processor 16GB DDR4 512GB M.2 2280 SSD WiFi5 BT4.2 up to 4TB Mini PC Windows 11",
+      "shortDescription": "ACEMAGIC K1 Mini PC AMD Ryzen Embedded R2544 Processor 16GB DDR4 512GB M.2 2280 SSD WiFi5 BT4.2 up to 4TB Mini PC Window",
+      "description": "Processor Main Frequency: 3.35GHz. Memory Capacity: 16 GB. Hard Drive Capacity: 512GB. Model Number: K1. Processor Brand: AMD. Processor Model: AMD Ryzen Embedded R2544. Type: Mini PC. Graphics Card Type: Integrated. Brand Name: ACEMAGIC",
+      "price": {
+        "amount": 22218,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-008/1.jpg",
+          "alt": "ACEMAGIC K1 Mini PC AMD Ryzen Embedded R2544 Processor 16GB  - view 1"
+        },
+        {
+          "src": "/products/GG-008/2.jpg",
+          "alt": "ACEMAGIC K1 Mini PC AMD Ryzen Embedded R2544 Processor 16GB  - view 2"
+        },
+        {
+          "src": "/products/GG-008/3.jpg",
+          "alt": "ACEMAGIC K1 Mini PC AMD Ryzen Embedded R2544 Processor 16GB  - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "ACEMAGIC",
+      "options": [
+        {
+          "type": "Configuration",
+          "values": [
+            "Silver 8GB/256GB",
+            "Black 8GB/256GB",
+            "16GB RAM 512GB SSD"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-008-SILVER-8GB-256GB",
+          "options": {
+            "Configuration": "Silver 8GB/256GB"
+          },
+          "price": {
+            "amount": 22218,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-008-BLACK-8GB-256GB",
+          "options": {
+            "Configuration": "Black 8GB/256GB"
+          },
+          "price": {
+            "amount": 24222,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-008-16GB-RAM-512GB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 512GB SSD"
+          },
+          "price": {
+            "amount": 30027,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-009",
+      "slug": "kthin-k8-mini-pc-r7-h255-4-9ghz",
+      "name": "KTHIN K8 Mini PC R7 H255 4.9GHz WiFi6 BT5.2 Mini Computer DDR5 5600MHz PCIe4.0 SSD 2.5G LAN Dual USB4.0",
+      "shortDescription": "KTHIN K8 Mini PC R7 H255 4.9GHz WiFi6 BT5.2 Mini Computer DDR5 5600MHz PCIe4.0 SSD 2.5G LAN Dual USB4.0",
+      "description": "Processor Main Frequency: 4.9GHz. Memory Capacity: 16 GB. Hard Drive Capacity: 1TB. Model Number: K8. Processor Model: AMD Ryzen 7 H255. Type: Mini PC. Graphics Card Type: Integrated. Brand Name: KTHIN",
+      "price": {
+        "amount": 32322,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-009/1.jpg",
+          "alt": "KTHIN K8 Mini PC R7 H255 4.9GHz WiFi6 BT5.2 Mini Computer DD - view 1"
+        },
+        {
+          "src": "/products/GG-009/2.jpg",
+          "alt": "KTHIN K8 Mini PC R7 H255 4.9GHz WiFi6 BT5.2 Mini Computer DD - view 2"
+        },
+        {
+          "src": "/products/GG-009/3.jpg",
+          "alt": "KTHIN K8 Mini PC R7 H255 4.9GHz WiFi6 BT5.2 Mini Computer DD - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "KTHIN",
+      "options": [
+        {
+          "type": "Configuration",
+          "values": [
+            "Barebone (no RAM/SSD/OS)",
+            "16GB RAM 1TB SSD",
+            "32GB RAM 1TB SSD"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-009-BAREBONE-NO-RAM-SSD-OS",
+          "options": {
+            "Configuration": "Barebone (no RAM/SSD/OS)"
+          },
+          "price": {
+            "amount": 32322,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-009-16GB-RAM-1TB-SSD",
+          "options": {
+            "Configuration": "16GB RAM 1TB SSD"
+          },
+          "price": {
+            "amount": 76239,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-009-32GB-RAM-1TB-SSD",
+          "options": {
+            "Configuration": "32GB RAM 1TB SSD"
+          },
+          "price": {
+            "amount": 92269,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-010",
+      "slug": "bmax-x15-pro-15-6-inch-16gb-ram",
+      "name": "BMAX X15 Pro 15.6-inch 16GB RAM 512GB SSD Intel 12th Gen N100 Windows 11 Laptop 1920x1080 HDMI Wi-Fi USB PC",
+      "shortDescription": "BMAX X15 Pro 15.6-inch 16GB RAM 512GB SSD Intel 12th Gen N100 Windows 11 Laptop 1920x1080 HDMI Wi-Fi USB PC",
+      "description": "Battery Capacity: 4500mAh. Expandable storage: Yes. Graphics Brand: Intel. Graphic Type: Integrated. CPU: Intel N100 (12th gen). Weight: 1.5-1.8Kg. Display Ratio: 16:9. Type: Laptop. Brand Name: BMAX. Display Size: 15.6\". Display Resolution: 1920x1080",
+      "price": {
+        "amount": 27804,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-010/2.png",
+          "alt": "BMAX X15 Pro 15.6-inch 16GB RAM 512GB SSD Intel 12th Gen N10 - view 2"
+        },
+        {
+          "src": "/products/GG-010/3.jpg",
+          "alt": "BMAX X15 Pro 15.6-inch 16GB RAM 512GB SSD Intel 12th Gen N10 - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "BMAX"
+    },
+    {
+      "sku": "GG-011",
+      "slug": "keychron-m6-wireless-mouse-all-silent-micro-switch",
+      "name": "Keychron M6 Wireless Mouse All Silent Micro Switch PixArt 3950 Sensor 8K / PixArt 3311 Sensor 1K Polling Rate Dual Scrolling Modes",
+      "shortDescription": "Keychron M6 Wireless Mouse All Silent Micro Switch PixArt 3950 Sensor 8K / PixArt 3311 Sensor 1K Polling Rate Dual Scrol",
+      "description": "Acceleration: 50 G. Gross Weight: 86g. Power Type: Rechargeable. Number of Rollers: 2. Hand Orientation: Right. DPI: 26000. Interface Type: USB. Battery Included: Yes. Type: 2.4GHz Wireless. Brand Name: Keychron",
+      "price": {
+        "amount": 5322,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-011/1.jpg",
+          "alt": "Keychron M6 Wireless Mouse All Silent Micro Switch PixArt 3950 Sensor 8K / PixAr"
+        },
+        {
+          "src": "/products/GG-011/2.jpg",
+          "alt": "Keychron M6 Wireless Mouse All Silent Micro Switch PixArt 39 - view 2"
+        },
+        {
+          "src": "/products/GG-011/3.jpg",
+          "alt": "Keychron M6 Wireless Mouse All Silent Micro Switch PixArt 39 - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Keychron",
+      "options": [
+        {
+          "type": "Color / Sensor",
+          "values": [
+            "White (1K)",
+            "Black (1K)",
+            "White (8K)",
+            "Black (8K)"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-011-WHITE-1K",
+          "options": {
+            "Color / Sensor": "White (1K)"
+          },
+          "price": {
+            "amount": 5322,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-011-BLACK-1K",
+          "options": {
+            "Color / Sensor": "Black (1K)"
+          },
+          "price": {
+            "amount": 5421,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-011-WHITE-8K",
+          "options": {
+            "Color / Sensor": "White (8K)"
+          },
+          "price": {
+            "amount": 8105,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-011-BLACK-8K",
+          "options": {
+            "Color / Sensor": "Black (8K)"
+          },
+          "price": {
+            "amount": 8375,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-012",
+      "slug": "ajazz-nj07-wireless-gaming-mouse-59g-lightweight-pixart",
+      "name": "AJAZZ NJ07 Wireless Gaming Mouse, 59g Lightweight, PixArt Sensor PAW3311, 6 DPI up to 12K, 2.4G/USB-C Wired PC Mouse for Gamers",
+      "shortDescription": "AJAZZ NJ07 Wireless Gaming Mouse, 59g Lightweight, PixArt Sensor PAW3311, 6 DPI up to 12K, 2.4G/USB-C Wired PC Mouse for",
+      "description": "Weight: 59g. Sensor: PixArt PAW3311. DPI: up to 12K, 6 levels. Battery Included: Yes. Type: 2.4GHz Wireless / USB-C Wired. Brand Name: AJAZZ",
+      "price": {
+        "amount": 2487,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-012/1.png",
+          "alt": "AJAZZ NJ07 Wireless Gaming Mouse, 59g Lightweight, PixArt Sensor PAW3311, 6 DPI "
+        },
+        {
+          "src": "/products/GG-012/2.png",
+          "alt": "AJAZZ NJ07 Wireless Gaming Mouse, 59g Lightweight, PixArt Se - view 2"
+        },
+        {
+          "src": "/products/GG-012/3.png",
+          "alt": "AJAZZ NJ07 Wireless Gaming Mouse, 59g Lightweight, PixArt Se - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "AJAZZ",
+      "options": [
+        {
+          "type": "Color",
+          "values": [
+            "Black",
+            "White"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-012-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "price": {
+            "amount": 2487,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-012-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "price": {
+            "amount": 3407,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-013",
+      "slug": "razer-deathadder-essential-wired-gaming-mouse-6400dpi-5",
+      "name": "Razer DeathAdder Essential Wired Gaming Mouse 6400DPI 5 Independent Buttons For Laptop PC Gamer",
+      "shortDescription": "Razer DeathAdder Essential Wired Gaming Mouse 6400DPI 5 Independent Buttons For Laptop PC Gamer",
+      "description": "Gross Weight: 200g. Power Type: Battery. Hand Orientation: Right. DPI: 6400. Interface Type: USB. Type: Wired. Brand Name: Razer",
+      "price": {
+        "amount": 1139,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-013/1.jpg",
+          "alt": "Razer DeathAdder Essential Wired Gaming Mouse 6400DPI 5 Independent Buttons For "
+        },
+        {
+          "src": "/products/GG-013/2.jpg",
+          "alt": "Razer DeathAdder Essential Wired Gaming Mouse 6400DPI 5 Inde - view 2"
+        },
+        {
+          "src": "/products/GG-013/3.jpg",
+          "alt": "Razer DeathAdder Essential Wired Gaming Mouse 6400DPI 5 Inde - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Razer",
+      "options": [
+        {
+          "type": "Color",
+          "values": [
+            "White",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-013-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "price": {
+            "amount": 1139,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-013-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "price": {
+            "amount": 1189,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-014",
+      "slug": "m20-wired-mouse-1200dpi-computer-office-mouse-non",
+      "name": "M20 Wired Mouse 1200DPI Computer Office Mouse Non-slip Matte Texture for Business Office Home Laptop",
+      "shortDescription": "M20 Wired Mouse 1200DPI Computer Office Mouse Non-slip Matte Texture for Business Office Home Laptop",
+      "description": "Gross Weight: 70g. Number of Rollers: 1. Hand Orientation: Both Hands. DPI: 1200. Type: Wired. Interface: USB",
+      "price": {
+        "amount": 323,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-014/1.jpg",
+          "alt": "M20 Wired Mouse 1200DPI Computer Office Mouse Non-slip Matte Texture for Busines"
+        },
+        {
+          "src": "/products/GG-014/2.jpg",
+          "alt": "M20 Wired Mouse 1200DPI Computer Office Mouse Non-slip Matte - view 2"
+        },
+        {
+          "src": "/products/GG-014/3.jpg",
+          "alt": "M20 Wired Mouse 1200DPI Computer Office Mouse Non-slip Matte - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "options": [
+        {
+          "type": "Color",
+          "values": [
+            "Purple",
+            "Black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-014-PURPLE",
+          "options": {
+            "Color": "Purple"
+          },
+          "price": {
+            "amount": 323,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-014-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "price": {
+            "amount": 329,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-015",
+      "slug": "rechargeable-bluetooth-wireless-mouse-silent-ergonomic-mini-mouse",
+      "name": "Rechargeable Bluetooth Wireless Mouse Silent Ergonomic Mini Mouse 2.4GHz Optical Mice For PC",
+      "shortDescription": "Rechargeable Bluetooth Wireless Mouse Silent Ergonomic Mini Mouse 2.4GHz Optical Mice For PC",
+      "description": "Power Type: Rechargeable. Hand Orientation: Both Hands. Style: Mini. DPI: 1600. Battery Included: Yes. Type: 2.4GHz Wireless + Bluetooth. Brand Name: ONEVAN. Number of Buttons: 4",
+      "price": {
+        "amount": 471,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-015/1.jpg",
+          "alt": "Rechargeable Bluetooth Wireless Mouse Silent Ergonomic Mini Mouse 2.4GHz Optical"
+        },
+        {
+          "src": "/products/GG-015/2.jpg",
+          "alt": "Rechargeable Bluetooth Wireless Mouse Silent Ergonomic Mini  - view 2"
+        },
+        {
+          "src": "/products/GG-015/3.jpg",
+          "alt": "Rechargeable Bluetooth Wireless Mouse Silent Ergonomic Mini  - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "ONEVAN",
+      "options": [
+        {
+          "type": "Color",
+          "values": [
+            "White",
+            "Pink",
+            "Dark green",
+            "Yellow",
+            "Green",
+            "Black",
+            "Purple"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-015-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "price": {
+            "amount": 471,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-PINK",
+          "options": {
+            "Color": "Pink"
+          },
+          "price": {
+            "amount": 479,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-DARK-GREEN",
+          "options": {
+            "Color": "Dark green"
+          },
+          "price": {
+            "amount": 509,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-YELLOW",
+          "options": {
+            "Color": "Yellow"
+          },
+          "price": {
+            "amount": 510,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-GREEN",
+          "options": {
+            "Color": "Green"
+          },
+          "price": {
+            "amount": 510,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-BLACK",
+          "options": {
+            "Color": "Black"
+          },
+          "price": {
+            "amount": 529,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-015-PURPLE",
+          "options": {
+            "Color": "Purple"
+          },
+          "price": {
+            "amount": 530,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-016",
+      "slug": "wireless-silent-mouse-2-4g-portable-mobile-optical",
+      "name": "Wireless Silent Mouse 2.4G Portable Mobile Optical Office Mouse Adjustable DPI for Notebook PC Laptop MacBook",
+      "shortDescription": "Wireless Silent Mouse 2.4G Portable Mobile Optical Office Mouse Adjustable DPI for Notebook PC Laptop MacBook",
+      "description": "Power Type: Battery. Hand Orientation: Both Hands. Style: Optical roller. DPI: 1600. Interface Type: USB. Battery Included: No. Type: 2.4GHz Wireless. Brand Name: Kebidumei. Number of Buttons: 6",
+      "price": {
+        "amount": 429,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-016/1.jpg",
+          "alt": "Wireless Silent Mouse 2.4G Portable Mobile Optical Office Mouse Adjustable DPI f"
+        },
+        {
+          "src": "/products/GG-016/2.jpg",
+          "alt": "Wireless Silent Mouse 2.4G Portable Mobile Optical Office Mo - view 2"
+        },
+        {
+          "src": "/products/GG-016/3.jpg",
+          "alt": "Wireless Silent Mouse 2.4G Portable Mobile Optical Office Mo - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Kebidumei"
+    },
+    {
+      "sku": "GG-017",
+      "slug": "2-4g-wireless-mouse-1600dpi-optical-gamer-mouse",
+      "name": "2.4G Wireless Mouse 1600DPI Optical Gamer Mouse 6 Buttons with USB Receiver for PC Laptop",
+      "shortDescription": "2.4G Wireless Mouse 1600DPI Optical Gamer Mouse 6 Buttons with USB Receiver for PC Laptop",
+      "description": "Gross Weight: 70g. Power Type: Battery. Hand Orientation: Right. Style: Mini. DPI: 1600. Interface Type: USB. Battery Included: No. Type: 2.4GHz Wireless. Number of Buttons: 6",
+      "price": {
+        "amount": 442,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-017/1.jpg",
+          "alt": "2.4G Wireless Mouse 1600DPI Optical Gamer Mouse 6 Buttons with USB Receiver for "
+        },
+        {
+          "src": "/products/GG-017/2.jpg",
+          "alt": "2.4G Wireless Mouse 1600DPI Optical Gamer Mouse 6 Buttons wi - view 2"
+        },
+        {
+          "src": "/products/GG-017/3.jpg",
+          "alt": "2.4G Wireless Mouse 1600DPI Optical Gamer Mouse 6 Buttons wi - view 3"
+        }
+      ],
+      "category": "mice",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      }
+    },
+    {
+      "sku": "GG-018",
+      "slug": "ajazz-ak992-retro-wired-mechanical-keyboard-98-key",
+      "name": "AJAZZ AK992 Retro Wired Mechanical Keyboard, 98-Key Full Layout, Hot-Swappable USB Gaming Keyboard with Red Switches",
+      "shortDescription": "AJAZZ AK992 Retro Wired Mechanical Keyboard, 98-Key Full Layout, Hot-Swappable USB Gaming Keyboard with Red Switches",
+      "description": "Style: Standard. Interface Type: USB. Operation Style: Mechanical. Language: English. Keyboard Standard: 98 Keys. Switches: Red, Hot-Swappable. Type: Wired. Brand Name: AJAZZ. Model: AK992",
+      "price": {
+        "amount": 3348,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-018/1.jpg",
+          "alt": "AJAZZ AK992 Retro Wired Mechanical Keyboard, 98-Key Full Layout, Hot-Swappable U"
+        },
+        {
+          "src": "/products/GG-018/2.jpg",
+          "alt": "AJAZZ AK992 Retro Wired Mechanical Keyboard, 98-Key Full Lay - view 2"
+        },
+        {
+          "src": "/products/GG-018/3.jpg",
+          "alt": "AJAZZ AK992 Retro Wired Mechanical Keyboard, 98-Key Full Lay - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "AJAZZ"
+    },
+    {
+      "sku": "GG-019",
+      "slug": "darkbeacon-flux-68-he-gaming-keyboard-65-hall",
+      "name": "DarkBeacon Flux 68 HE Gaming Keyboard 65%, Hall Effect Magnetic Switch, 0.01mm Fast Trigger, Adjustable Actuation, Hot-Swap, 8KHz Polling, RGB Backlit",
+      "shortDescription": "DarkBeacon Flux 68 HE Gaming Keyboard 65%, Hall Effect Magnetic Switch, 0.01mm Fast Trigger, Adjustable Actuation, Hot-S",
+      "description": "Keycap printing: Doubleshot. Keycap material: ABS plastic. Hot swap: Yes. Backlight Type: Multicolor RGB. Style: 65% (68 keys). Interface Type: USB, Type-C. Operation Style: Mechanical (Hall Effect). Language: English. Type: Wired. Brand Name: DarkBeacon",
+      "price": {
+        "amount": 5163,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-019/1.jpg",
+          "alt": "DarkBeacon Flux 68 HE Gaming Keyboard 65%, Hall Effect Magnetic Switch, 0.01mm F"
+        },
+        {
+          "src": "/products/GG-019/2.jpg",
+          "alt": "DarkBeacon Flux 68 HE Gaming Keyboard 65%, Hall Effect Magne - view 2"
+        },
+        {
+          "src": "/products/GG-019/3.jpg",
+          "alt": "DarkBeacon Flux 68 HE Gaming Keyboard 65%, Hall Effect Magne - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "DarkBeacon"
+    },
+    {
+      "sku": "GG-020",
+      "slug": "kebidumei-104-key-backlit-mechanical-keyboard-wired-gaming",
+      "name": "Kebidumei 104-Key Backlit Mechanical Keyboard Wired Gaming Luminous Keyboard And Mouse Set for Gamer PC Laptop Office",
+      "shortDescription": "Kebidumei 104-Key Backlit Mechanical Keyboard Wired Gaming Luminous Keyboard And Mouse Set for Gamer PC Laptop Office",
+      "description": "Backlight Type: Multicolor. Full Size keyboard: Yes. Wrist Support: Yes. Style: Standard, Gaming. Interface Type: USB. Operation Style: Membrane (capacitive). Language: English. Keyboard Standard: 104 Keys. Type: Wired. Brand Name: Kebidumei",
+      "price": {
+        "amount": 414,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-020/1.jpeg",
+          "alt": "Kebidumei 104-Key Backlit Mechanical Keyboard Wired Gaming Luminous Keyboard And"
+        },
+        {
+          "src": "/products/GG-020/2.jpeg",
+          "alt": "Kebidumei 104-Key Backlit Mechanical Keyboard Wired Gaming L - view 2"
+        },
+        {
+          "src": "/products/GG-020/3.jpeg",
+          "alt": "Kebidumei 104-Key Backlit Mechanical Keyboard Wired Gaming L - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Kebidumei",
+      "options": [
+        {
+          "type": "Set",
+          "values": [
+            "Mouse only",
+            "Keyboard only",
+            "Keyboard + Mouse"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-020-MOUSE-ONLY",
+          "options": {
+            "Set": "Mouse only"
+          },
+          "price": {
+            "amount": 414,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-020-KEYBOARD-ONLY",
+          "options": {
+            "Set": "Keyboard only"
+          },
+          "price": {
+            "amount": 1719,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-020-KEYBOARD-MOUSE",
+          "options": {
+            "Set": "Keyboard + Mouse"
+          },
+          "price": {
+            "amount": 1959,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-021",
+      "slug": "bluetooth-wireless-mini-keyboard-for-laptop-tablet-phone",
+      "name": "Bluetooth Wireless Mini Keyboard For Laptop Tablet Phone iPad Rechargeable For Android iOS Windows",
+      "shortDescription": "Bluetooth Wireless Mini Keyboard For Laptop Tablet Phone iPad Rechargeable For Android iOS Windows",
+      "description": "Keycap material: ABS plastic. Backlight: No. Style: Mini. Interface Type: USB, Bluetooth. Battery Included: Yes. Operation Style: Membrane. Language: English. Type: Bluetooth Wireless. Brand Name: Kebidumei. Operating Distance: Up to 10 meters",
+      "price": {
+        "amount": 711,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-021/1.jpg",
+          "alt": "Bluetooth Wireless Mini Keyboard For Laptop Tablet Phone iPad Rechargeable For A"
+        },
+        {
+          "src": "/products/GG-021/2.jpg",
+          "alt": "Bluetooth Wireless Mini Keyboard For Laptop Tablet Phone iPa - view 2"
+        },
+        {
+          "src": "/products/GG-021/3.jpg",
+          "alt": "Bluetooth Wireless Mini Keyboard For Laptop Tablet Phone iPa - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Kebidumei",
+      "options": [
+        {
+          "type": "Variant",
+          "values": [
+            "Black 7 inch",
+            "White 7 inch",
+            "White 10 inch",
+            "Black 10 inch"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-021-BLACK-7-INCH",
+          "options": {
+            "Variant": "Black 7 inch"
+          },
+          "price": {
+            "amount": 711,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-021-WHITE-7-INCH",
+          "options": {
+            "Variant": "White 7 inch"
+          },
+          "price": {
+            "amount": 739,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-021-WHITE-10-INCH",
+          "options": {
+            "Variant": "White 10 inch"
+          },
+          "price": {
+            "amount": 792,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-021-BLACK-10-INCH",
+          "options": {
+            "Variant": "Black 10 inch"
+          },
+          "price": {
+            "amount": 829,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-022",
+      "slug": "60-wired-gaming-mechanical-keyboard-rgb-backlit-ultra",
+      "name": "60% Wired Gaming Mechanical Keyboard RGB Backlit Ultra Compact Mini Layout for PC/Mac Gamers And Typists",
+      "shortDescription": "60% Wired Gaming Mechanical Keyboard RGB Backlit Ultra Compact Mini Layout for PC/Mac Gamers And Typists",
+      "description": "Style: 60% compact. Interface Type: USB. Operation Style: Mechanical. Language: UK. Keyboard Standard: Mini Keyboard. Type: Wired. Brand Name: 7KEYS. Backlight: RGB",
+      "price": {
+        "amount": 2289,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-022/1.png",
+          "alt": "60% Wired Gaming Mechanical Keyboard RGB Backlit Ultra Compact Mini Layout for P"
+        },
+        {
+          "src": "/products/GG-022/2.png",
+          "alt": "60% Wired Gaming Mechanical Keyboard RGB Backlit Ultra Compa - view 2"
+        },
+        {
+          "src": "/products/GG-022/3.png",
+          "alt": "60% Wired Gaming Mechanical Keyboard RGB Backlit Ultra Compa - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "7KEYS",
+      "options": [
+        {
+          "type": "Color",
+          "values": [
+            "White",
+            "Black (blue switch)"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-022-WHITE",
+          "options": {
+            "Color": "White"
+          },
+          "price": {
+            "amount": 2289,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-022-BLACK-BLUE-SWITCH",
+          "options": {
+            "Color": "Black (blue switch)"
+          },
+          "price": {
+            "amount": 2569,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-023",
+      "slug": "aula-mini60-he-pro-max-60-magnetic-switch",
+      "name": "AULA Mini60 HE/Pro/Max 60% Magnetic Switch Keyboard RGB Tri-Mode Wireless Mechanical Keyboard 8000Hz 0.01mm RT",
+      "shortDescription": "AULA Mini60 HE/Pro/Max 60% Magnetic Switch Keyboard RGB Tri-Mode Wireless Mechanical Keyboard 8000Hz 0.01mm RT",
+      "description": "Keycap material: PBT plastic. Hot swap: Yes. Backlight Type: Multicolor RGB. Style: 60% (61 keys). Battery Included: Yes. Operation Style: Mechanical (Magnetic). Language: English. Type: 2.4GHz Wireless Tri-Mode. Brand Name: AULA",
+      "price": {
+        "amount": 5499,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-023/1.jpg",
+          "alt": "AULA Mini60 HE/Pro/Max 60% Magnetic Switch Keyboard RGB Tri-Mode Wireless Mechan"
+        },
+        {
+          "src": "/products/GG-023/2.jpg",
+          "alt": "AULA Mini60 HE/Pro/Max 60% Magnetic Switch Keyboard RGB Tri- - view 2"
+        },
+        {
+          "src": "/products/GG-023/3.jpg",
+          "alt": "AULA Mini60 HE/Pro/Max 60% Magnetic Switch Keyboard RGB Tri- - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "AULA",
+      "options": [
+        {
+          "type": "Variant",
+          "values": [
+            "Black Standard",
+            "White Pro",
+            "Black Pro",
+            "Black Max",
+            "Black Max+"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-023-BLACK-STANDARD",
+          "options": {
+            "Variant": "Black Standard"
+          },
+          "price": {
+            "amount": 5499,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-023-WHITE-PRO",
+          "options": {
+            "Variant": "White Pro"
+          },
+          "price": {
+            "amount": 5699,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-023-BLACK-PRO",
+          "options": {
+            "Variant": "Black Pro"
+          },
+          "price": {
+            "amount": 5899,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-023-BLACK-MAX",
+          "options": {
+            "Variant": "Black Max"
+          },
+          "price": {
+            "amount": 6369,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-023-BLACK-MAX-2",
+          "options": {
+            "Variant": "Black Max+"
+          },
+          "price": {
+            "amount": 7039,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-024",
+      "slug": "k1000-mini-usb-wired-waterproof-multimedia-keyboard-104",
+      "name": "K1000 Mini USB Wired Waterproof Multimedia Keyboard 104 Keys Portable Laptop Accessory",
+      "shortDescription": "K1000 Mini USB Wired Waterproof Multimedia Keyboard 104 Keys Portable Laptop Accessory",
+      "description": "Style: Standard. Interface Type: USB. Operation Style: Membrane (capacitive). Language: Europe. Keyboard Standard: 104 Keys. Type: Wired. Brand Name: VBESTLIFE",
+      "price": {
+        "amount": 1049,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-024/1.jpg",
+          "alt": "K1000 Mini USB Wired Waterproof Multimedia Keyboard 104 Keys Portable Laptop Acc"
+        },
+        {
+          "src": "/products/GG-024/2.jpg",
+          "alt": "K1000 Mini USB Wired Waterproof Multimedia Keyboard 104 Keys - view 2"
+        },
+        {
+          "src": "/products/GG-024/3.jpg",
+          "alt": "K1000 Mini USB Wired Waterproof Multimedia Keyboard 104 Keys - view 3"
+        }
+      ],
+      "category": "keyboards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "VBESTLIFE"
+    },
+    {
+      "sku": "GG-025",
+      "slug": "mllse-mini-pc-g10-amd-r7-h255-24gb",
+      "name": "MLLSE Mini PC G10 AMD R7 H255 24GB LPDDR5 1TB SSD 8 Cores Desktop Computer BT5.2 WiFi 6 HDMI Type-C USB",
+      "shortDescription": "MLLSE Mini PC G10 AMD R7 H255 24GB LPDDR5 1TB SSD 8 Cores Desktop Computer BT5.2 WiFi 6 HDMI Type-C USB",
+      "description": "Memory Capacity: 24GB LPDDR5. Hard Drive Capacity: 1TB. Model Number: G10. Processor: AMD Ryzen 7 H255, 8 cores. Type: Mini PC. Graphics Card Type: Integrated. Brand Name: MLLSE",
+      "price": {
+        "amount": 47931,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-025/2.jpg",
+          "alt": "MLLSE Mini PC G10 AMD R7 H255 24GB LPDDR5 1TB SSD 8 Cores De - view 2"
+        },
+        {
+          "src": "/products/GG-025/3.jpg",
+          "alt": "MLLSE Mini PC G10 AMD R7 H255 24GB LPDDR5 1TB SSD 8 Cores De - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "MLLSE"
+    },
+    {
+      "sku": "GG-026",
+      "slug": "bmax-b11-power-mini-pc-intel-core-ultra",
+      "name": "BMAX B11 Power Mini PC Intel Core Ultra 7 155H 16 Cores 22 Threads 24GB RAM 1TB SSD WiFi Bluetooth USB HDMI Type-C Windows 11",
+      "shortDescription": "BMAX B11 Power Mini PC Intel Core Ultra 7 155H 16 Cores 22 Threads 24GB RAM 1TB SSD WiFi Bluetooth USB HDMI Type-C Windo",
+      "description": "Memory Capacity: 24GB. Hard Drive Capacity: 1TB. Model Number: B11 Power. Processor Model: Intel Core Ultra 7 155H, 16C/22T. Brand Name: BMAX. Type: Mini PC",
+      "price": {
+        "amount": 67448,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-026/2.png",
+          "alt": "BMAX B11 Power Mini PC Intel Core Ultra 7 155H 16 Cores 22 T - view 2"
+        },
+        {
+          "src": "/products/GG-026/3.png",
+          "alt": "BMAX B11 Power Mini PC Intel Core Ultra 7 155H 16 Cores 22 T - view 3"
+        }
+      ],
+      "category": "mini-pcs",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "BMAX"
+    },
+    {
+      "sku": "GG-027",
+      "slug": "ninkear-ybook15-15-6-inch-2-in-1",
+      "name": "Ninkear YBook15 15.6 Inch 2-in-1 Laptop AMD Ryzen 3 3250U 16GB DDR4 512GB SSD FHD IPS Touch Screen 360 Convertible Windows 11",
+      "shortDescription": "Ninkear YBook15 15.6 Inch 2-in-1 Laptop AMD Ryzen 3 3250U 16GB DDR4 512GB SSD FHD IPS Touch Screen 360 Convertible Windo",
+      "description": "Keyboards: Touchpad, Backlit Keyboard. Expandable storage: Yes. Memory Type: DDR4. Graphics: AMD Radeon Vega 3, Integrated. Max Turbo Frequency: 3.5GHz. Number of Cores: 2. CPU: AMD Ryzen 3 3250U. Weight: 1.8-2.0 KG. Screen Refresh Rate: 60 Hz. Dimensions: 35.8x23.3x2.3 cm. Brand Name: Ninkear. Display Size: 15.6\" FHD IPS Touch",
+      "price": {
+        "amount": 33988,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-027/1.png",
+          "alt": "Ninkear YBook15 15.6 Inch 2-in-1 Laptop AMD Ryzen 3 3250U 16 - view 1"
+        },
+        {
+          "src": "/products/GG-027/2.png",
+          "alt": "Ninkear YBook15 15.6 Inch 2-in-1 Laptop AMD Ryzen 3 3250U 16 - view 2"
+        },
+        {
+          "src": "/products/GG-027/3.png",
+          "alt": "Ninkear YBook15 15.6 Inch 2-in-1 Laptop AMD Ryzen 3 3250U 16 - view 3"
+        }
+      ],
+      "category": "laptops",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Ninkear"
+    },
+    {
+      "sku": "GG-028",
+      "slug": "soyo-nvidia-rtx-3060-12gb-graphics-card-gddr6",
+      "name": "SOYO NVIDIA RTX 3060 12GB Graphics Card GDDR6 192-Bit PCIe x16 4.0 8NM Game Video Card for Gaming Office Video Creation AI",
+      "shortDescription": "SOYO NVIDIA RTX 3060 12GB Graphics Card GDDR6 192-Bit PCIe x16 4.0 8NM Game Video Card for Gaming Office Video Creation ",
+      "description": "Condition: New. Power Connector: 8pin. Category: Desktop Graphics Card. Features: VR Ready. Chip Process: 8NM. Stream Processors: 3584. Cooler Type: Double Fan. Outputs: HDMI x1, DisplayPort x3. Video Memory Type: GDDR6. Memory Interface: 192 bit. Chipset: NVIDIA RTX 3060. Memory Clock: 1875 MHz. Interface: PCI Express 4.0. Video Memory: 12GB. Brand Name: SOYO",
+      "price": {
+        "amount": 32072,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-028/1.jpg",
+          "alt": "SOYO NVIDIA RTX 3060 12GB Graphics Card GDDR6 192-Bit PCIe x16 4.0 8NM Game Vide"
+        },
+        {
+          "src": "/products/GG-028/2.jpg",
+          "alt": "SOYO NVIDIA RTX 3060 12GB Graphics Card GDDR6 192-Bit PCIe x - view 2"
+        },
+        {
+          "src": "/products/GG-028/3.jpg",
+          "alt": "SOYO NVIDIA RTX 3060 12GB Graphics Card GDDR6 192-Bit PCIe x - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-029",
+      "slug": "soyo-amd-radeon-rx5700-8gb-gaming-graphics-card",
+      "name": "SOYO AMD Radeon RX5700 8GB Gaming Graphics Card GDDR6 256Bit PCIe x16 4.0 for Desktop Computer",
+      "shortDescription": "SOYO AMD Radeon RX5700 8GB Gaming Graphics Card GDDR6 256Bit PCIe x16 4.0 for Desktop Computer",
+      "description": "Condition: New. Power Connector: 6pin + 8pin. Category: Desktop Graphics Card. Features: VR Ready. Chip Process: 7NM. Stream Processors: 2304. Cooler Type: Double Fan. Outputs: HDMI x1, DisplayPort x3. Video Memory Type: GDDR6. Memory Interface: 256 bit. Chipset: AMD Radeon RX 5700. Core Clock: 1625 MHz. Video Memory: 8 GB. Brand Name: SOYO",
+      "price": {
+        "amount": 18273,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-029/1.jpg",
+          "alt": "SOYO AMD Radeon RX5700 8GB Gaming Graphics Card GDDR6 256Bit - view 1"
+        },
+        {
+          "src": "/products/GG-029/2.jpg",
+          "alt": "SOYO AMD Radeon RX5700 8GB Gaming Graphics Card GDDR6 256Bit - view 2"
+        },
+        {
+          "src": "/products/GG-029/3.jpg",
+          "alt": "SOYO AMD Radeon RX5700 8GB Gaming Graphics Card GDDR6 256Bit - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-030",
+      "slug": "soyo-amd-radeon-rx580-8gb-gaming-graphics-card",
+      "name": "SOYO AMD Radeon RX580 8GB Gaming Graphics Card 2048SP GDDR5 256Bit PCIe 3.0 x16 DP DVI GPU Desktop Video Card",
+      "shortDescription": "SOYO AMD Radeon RX580 8GB Gaming Graphics Card 2048SP GDDR5 256Bit PCIe 3.0 x16 DP DVI GPU Desktop Video Card",
+      "description": "Power Connector: 6pin. Category: Desktop Graphics Card. Chip Process: 14NM. Stream Processors: 2048. Cooler Type: Double Fan. Outputs: DVI-D, DisplayPort, HDMI. Video Memory Type: GDDR5. Memory Interface: 256 bit. Chipset: AMD Radeon RX 580 2048SP. Core Clock: 1206 MHz. Memory Clock: 7000 MHz. Interface: PCI Express 3.0 x16. Video Memory: 8 GB. Brand Name: SOYO",
+      "price": {
+        "amount": 10560,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-030/1.jpg",
+          "alt": "SOYO AMD Radeon RX580 8GB Gaming Graphics Card 2048SP GDDR5 256Bit PCIe 3.0 x16 "
+        },
+        {
+          "src": "/products/GG-030/2.jpg",
+          "alt": "SOYO AMD Radeon RX580 8GB Gaming Graphics Card 2048SP GDDR5  - view 2"
+        },
+        {
+          "src": "/products/GG-030/3.jpg",
+          "alt": "SOYO AMD Radeon RX580 8GB Gaming Graphics Card 2048SP GDDR5  - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-031",
+      "slug": "soyo-nvidia-geforce-rtx-3070-8gb-gddr6-256",
+      "name": "SOYO NVIDIA GeForce RTX 3070 8GB GDDR6 256 Bit Gaming Graphics Card GPU Video Card for Desktop Computer",
+      "shortDescription": "SOYO NVIDIA GeForce RTX 3070 8GB GDDR6 256 Bit Gaming Graphics Card GPU Video Card for Desktop Computer",
+      "description": "Condition: New. Power Connector: 8pin + 8pin. Category: Desktop Graphics Card. Features: VR Ready. Max Resolution: 7680x4320. Chip Process: 8NM. Stream Processors: 5888. Cooler Type: Double Fan. Outputs: HDMI x1, DisplayPort x3. Video Memory Type: GDDR6. Memory Interface: 256 bit. Chipset: NVIDIA RTX 3070. Interface: PCI Express 4.0 x16. Video Memory: 8 GB. Brand Name: SOYO",
+      "price": {
+        "amount": 30800,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-031/2.jpg",
+          "alt": "SOYO NVIDIA GeForce RTX 3070 8GB GDDR6 256 Bit Gaming Graphi - view 2"
+        },
+        {
+          "src": "/products/GG-031/3.jpg",
+          "alt": "SOYO NVIDIA GeForce RTX 3070 8GB GDDR6 256 Bit Gaming Graphi - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-032",
+      "slug": "gpu-graphics-card-rtx-3060-3080-3090-4080",
+      "name": "GPU Graphics Card RTX 3060/3080/3090/4080 Super for AI Training Deep Learning Gaming Workstation Video Rendering",
+      "shortDescription": "GPU Graphics Card RTX 3060/3080/3090/4080 Super for AI Training Deep Learning Gaming Workstation Video Rendering",
+      "description": "Category: Desktop Graphics Card. Use case: AI Training, Deep Learning, Gaming, Rendering",
+      "price": {
+        "amount": 34792,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-032/1.png",
+          "alt": "GPU Graphics Card RTX 3060/3080/3090/4080 Super for AI Training Deep Learning Ga"
+        },
+        {
+          "src": "/products/GG-032/2.png",
+          "alt": "GPU Graphics Card RTX 3060/3080/3090/4080 Super for AI Train - view 2"
+        },
+        {
+          "src": "/products/GG-032/3.jpg",
+          "alt": "GPU Graphics Card RTX 3060/3080/3090/4080 Super for AI Train - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "options": [
+        {
+          "type": "Model",
+          "values": [
+            "RTX 3060 12GB Triple Fan",
+            "RTX 3080 20GB Reference Single Fan",
+            "RTX 3080 20GB Triple Fan",
+            "RTX 3080 20GB Triple Fan Supreme",
+            "RTX 3090 24GB Reference Single Fan",
+            "RTX 4080 Super 32GB Single Fan"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-032-RTX-3060-12GB-TRIPLE-FAN",
+          "options": {
+            "Model": "RTX 3060 12GB Triple Fan"
+          },
+          "price": {
+            "amount": 34792,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-032-RTX-3080-20GB-REFERENCE",
+          "options": {
+            "Model": "RTX 3080 20GB Reference Single Fan"
+          },
+          "price": {
+            "amount": 55892,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-032-RTX-3080-20GB-TRIPLE-FAN",
+          "options": {
+            "Model": "RTX 3080 20GB Triple Fan"
+          },
+          "price": {
+            "amount": 55892,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-032-RTX-3080-20GB-TRIPLE-FAN-2",
+          "options": {
+            "Model": "RTX 3080 20GB Triple Fan Supreme"
+          },
+          "price": {
+            "amount": 57912,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-032-RTX-3090-24GB-REFERENCE",
+          "options": {
+            "Model": "RTX 3090 24GB Reference Single Fan"
+          },
+          "price": {
+            "amount": 118855,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-032-RTX-4080-SUPER-32GB-SING",
+          "options": {
+            "Model": "RTX 4080 Super 32GB Single Fan"
+          },
+          "price": {
+            "amount": 189001,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-033",
+      "slug": "soyo-amd-rx5700-8gb-graphics-card-gddr6-256bit",
+      "name": "SOYO AMD RX5700 8GB Graphics Card GDDR6 256Bit 8pin+6pin 7nm PCIe 4.0 DPx3 HDMIx1 Video Card For Desktop Gaming GPU",
+      "shortDescription": "SOYO AMD RX5700 8GB Graphics Card GDDR6 256Bit 8pin+6pin 7nm PCIe 4.0 DPx3 HDMIx1 Video Card For Desktop Gaming GPU",
+      "description": "Condition: New. Power Connector: 6pin + 8pin. Category: Desktop Graphics Card. Features: VR Ready. Chip Process: 7NM. Stream Processors: 2304. Cooler Type: Double Fan. Outputs: HDMI x1, DisplayPort x3. Video Memory Type: GDDR6. Memory Interface: 256 bit. Chipset: AMD Radeon RX 5700. Core Clock: 1625 MHz. Interface: PCI Express 4.0 x16. Video Memory: 8 GB. Brand Name: SOYO",
+      "price": {
+        "amount": 19922,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-033/2.jpg",
+          "alt": "SOYO AMD RX5700 8GB Graphics Card GDDR6 256Bit 8pin+6pin 7nm - view 2"
+        },
+        {
+          "src": "/products/GG-033/3.jpg",
+          "alt": "SOYO AMD RX5700 8GB Graphics Card GDDR6 256Bit 8pin+6pin 7nm - view 3"
+        }
+      ],
+      "category": "graphics-cards",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SOYO"
+    },
+    {
+      "sku": "GG-034",
+      "slug": "samsung-desktop-ram-dimm-memory-ddr3-1866-1600",
+      "name": "SAMSUNG Desktop RAM DIMM Memory DDR3 1866/1600/1333MHz DDR4 3200/2666/2400MHz 16GB 8GB 4GB 2GB High Performance",
+      "shortDescription": "SAMSUNG Desktop RAM DIMM Memory DDR3 1866/1600/1333MHz DDR4 3200/2666/2400MHz 16GB 8GB 4GB 2GB High Performance",
+      "description": "RGB: No. Cooling Fin: No. Type: DDR DIMM. Application: Desktop. Brand Name: SAMSUNG",
+      "price": {
+        "amount": 909,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-034/2.jpg",
+          "alt": "SAMSUNG Desktop RAM DIMM Memory DDR3 1866/1600/1333MHz DDR4  - view 2"
+        },
+        {
+          "src": "/products/GG-034/3.jpg",
+          "alt": "SAMSUNG Desktop RAM DIMM Memory DDR3 1866/1600/1333MHz DDR4  - view 3"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SAMSUNG",
+      "options": [
+        {
+          "type": "Memory",
+          "values": [
+            "DDR3 2GB 1066MHz",
+            "DDR3 2GB 1333MHz",
+            "DDR3 2GB 1600MHz",
+            "DDR3 4GB 1066MHz",
+            "DDR3 4GB 1333MHz",
+            "DDR3 4GB 1600MHz",
+            "DDR3 8GB 1333MHz",
+            "DDR3 8GB 1600MHz",
+            "DDR3 8GB 1866MHz",
+            "DDR4 4GB 2133MHz",
+            "DDR4 4GB 2400MHz",
+            "DDR4 4GB 2666MHz"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-034-DDR3-2GB-1066MHZ",
+          "options": {
+            "Memory": "DDR3 2GB 1066MHz"
+          },
+          "price": {
+            "amount": 909,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-2GB-1333MHZ",
+          "options": {
+            "Memory": "DDR3 2GB 1333MHz"
+          },
+          "price": {
+            "amount": 909,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-2GB-1600MHZ",
+          "options": {
+            "Memory": "DDR3 2GB 1600MHz"
+          },
+          "price": {
+            "amount": 909,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-4GB-1066MHZ",
+          "options": {
+            "Memory": "DDR3 4GB 1066MHz"
+          },
+          "price": {
+            "amount": 1089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-4GB-1333MHZ",
+          "options": {
+            "Memory": "DDR3 4GB 1333MHz"
+          },
+          "price": {
+            "amount": 1099,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-4GB-1600MHZ",
+          "options": {
+            "Memory": "DDR3 4GB 1600MHz"
+          },
+          "price": {
+            "amount": 1089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-8GB-1333MHZ",
+          "options": {
+            "Memory": "DDR3 8GB 1333MHz"
+          },
+          "price": {
+            "amount": 2209,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-8GB-1600MHZ",
+          "options": {
+            "Memory": "DDR3 8GB 1600MHz"
+          },
+          "price": {
+            "amount": 2219,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR3-8GB-1866MHZ",
+          "options": {
+            "Memory": "DDR3 8GB 1866MHz"
+          },
+          "price": {
+            "amount": 2209,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR4-4GB-2133MHZ",
+          "options": {
+            "Memory": "DDR4 4GB 2133MHz"
+          },
+          "price": {
+            "amount": 3259,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR4-4GB-2400MHZ",
+          "options": {
+            "Memory": "DDR4 4GB 2400MHz"
+          },
+          "price": {
+            "amount": 3269,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-034-DDR4-4GB-2666MHZ",
+          "options": {
+            "Memory": "DDR4 4GB 2666MHz"
+          },
+          "price": {
+            "amount": 3269,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-035",
+      "slug": "ldyn-ddr2-ddr3-ddr4-2gb-4gb-8gb-16gb",
+      "name": "LDYN DDR2 DDR3 DDR4 2GB 4GB 8GB 16GB Laptop RAM SODIMM PC2 667/800MHz PC3 1333/1600MHz PC4 2133/2400/2666/3200MHz",
+      "shortDescription": "LDYN DDR2 DDR3 DDR4 2GB 4GB 8GB 16GB Laptop RAM SODIMM PC2 667/800MHz PC3 1333/1600MHz PC4 2133/2400/2666/3200MHz",
+      "description": "RGB: No. CL: 11. Memory Voltage: 1.35V. Type: DDR SODIMM. Application: Laptop. Brand Name: LDYN",
+      "price": {
+        "amount": 670,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-035/1.png",
+          "alt": "LDYN DDR2 DDR3 DDR4 2GB 4GB 8GB 16GB Laptop RAM SODIMM PC2 667/800MHz PC3 1333/1"
+        },
+        {
+          "src": "/products/GG-035/2.png",
+          "alt": "LDYN DDR2 DDR3 DDR4 2GB 4GB 8GB 16GB Laptop RAM SODIMM PC2 6 - view 2"
+        },
+        {
+          "src": "/products/GG-035/3.png",
+          "alt": "LDYN DDR2 DDR3 DDR4 2GB 4GB 8GB 16GB Laptop RAM SODIMM PC2 6 - view 3"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "LDYN",
+      "options": [
+        {
+          "type": "Memory",
+          "values": [
+            "DDR3 2GB 1333",
+            "DDR3 4GB 1333",
+            "DDR2 2GB 800",
+            "DDR2 2GB 667",
+            "DDR3 8GB 1333",
+            "DDR4 4GB 2400",
+            "DDR4 4GB 2666",
+            "DDR4 8GB 2133",
+            "DDR4 8GB 2400",
+            "DDR4 8GB 2666",
+            "DDR4 16GB 2133",
+            "DDR4 16GB 2400"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-035-DDR3-2GB-1333",
+          "options": {
+            "Memory": "DDR3 2GB 1333"
+          },
+          "price": {
+            "amount": 670,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR3-4GB-1333",
+          "options": {
+            "Memory": "DDR3 4GB 1333"
+          },
+          "price": {
+            "amount": 752,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR2-2GB-800",
+          "options": {
+            "Memory": "DDR2 2GB 800"
+          },
+          "price": {
+            "amount": 814,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR2-2GB-667",
+          "options": {
+            "Memory": "DDR2 2GB 667"
+          },
+          "price": {
+            "amount": 844,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR3-8GB-1333",
+          "options": {
+            "Memory": "DDR3 8GB 1333"
+          },
+          "price": {
+            "amount": 1749,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-4GB-2400",
+          "options": {
+            "Memory": "DDR4 4GB 2400"
+          },
+          "price": {
+            "amount": 2109,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-4GB-2666",
+          "options": {
+            "Memory": "DDR4 4GB 2666"
+          },
+          "price": {
+            "amount": 2149,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-8GB-2133",
+          "options": {
+            "Memory": "DDR4 8GB 2133"
+          },
+          "price": {
+            "amount": 4279,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-8GB-2400",
+          "options": {
+            "Memory": "DDR4 8GB 2400"
+          },
+          "price": {
+            "amount": 4289,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-8GB-2666",
+          "options": {
+            "Memory": "DDR4 8GB 2666"
+          },
+          "price": {
+            "amount": 4299,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-16GB-2133",
+          "options": {
+            "Memory": "DDR4 16GB 2133"
+          },
+          "price": {
+            "amount": 6869,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-035-DDR4-16GB-2400",
+          "options": {
+            "Memory": "DDR4 16GB 2400"
+          },
+          "price": {
+            "amount": 6869,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-036",
+      "slug": "kingston-8gb-4gb-ram-ddr3-ddr4-2666-2400",
+      "name": "Kingston 8GB 4GB RAM DDR3 DDR4 2666/2400/2133MHz Desktop Memory 1.2V DIMM DDR3 1866/1600/1333MHz 1.5V 1.35V",
+      "shortDescription": "Kingston 8GB 4GB RAM DDR3 DDR4 2666/2400/2133MHz Desktop Memory 1.2V DIMM DDR3 1866/1600/1333MHz 1.5V 1.35V",
+      "description": "RGB: No. Cooling Fin: Yes. Interface Type: 288pin (DDR4) / 240pin (DDR3). Type: DDR DIMM. Application: Desktop. Brand Name: Kingston",
+      "price": {
+        "amount": 2089,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-036/1.jpg",
+          "alt": "Kingston 8GB 4GB RAM DDR3 DDR4 2666/2400/2133MHz Desktop Memory 1.2V DIMM DDR3 1"
+        },
+        {
+          "src": "/products/GG-036/2.jpg",
+          "alt": "Kingston 8GB 4GB RAM DDR3 DDR4 2666/2400/2133MHz Desktop Mem - view 2"
+        },
+        {
+          "src": "/products/GG-036/3.jpg",
+          "alt": "Kingston 8GB 4GB RAM DDR3 DDR4 2666/2400/2133MHz Desktop Mem - view 3"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Kingston",
+      "options": [
+        {
+          "type": "Memory",
+          "values": [
+            "DDR3 4GB 1333 1.5V",
+            "DDR3 4GB 1600 1.5V",
+            "DDR3 4GB 1866 1.5V",
+            "DDR3 4GB 1333 1.35V",
+            "DDR3 4GB 1600 1.35V",
+            "DDR3 4GB 1866 1.35V",
+            "DDR3 8GB 1600 1.35V",
+            "DDR3 8GB 1333 1.5V",
+            "DDR3 8GB 1600 1.5V",
+            "DDR3 8GB 1866 1.5V",
+            "DDR3 8GB 1333 1.35V",
+            "DDR3 8GB 1866 1.35V"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-036-DDR3-4GB-1333-1-5V",
+          "options": {
+            "Memory": "DDR3 4GB 1333 1.5V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-4GB-1600-1-5V",
+          "options": {
+            "Memory": "DDR3 4GB 1600 1.5V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-4GB-1866-1-5V",
+          "options": {
+            "Memory": "DDR3 4GB 1866 1.5V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-4GB-1333-1-35V",
+          "options": {
+            "Memory": "DDR3 4GB 1333 1.35V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-4GB-1600-1-35V",
+          "options": {
+            "Memory": "DDR3 4GB 1600 1.35V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-4GB-1866-1-35V",
+          "options": {
+            "Memory": "DDR3 4GB 1866 1.35V"
+          },
+          "price": {
+            "amount": 2089,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1600-1-35V",
+          "options": {
+            "Memory": "DDR3 8GB 1600 1.35V"
+          },
+          "price": {
+            "amount": 2669,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1333-1-5V",
+          "options": {
+            "Memory": "DDR3 8GB 1333 1.5V"
+          },
+          "price": {
+            "amount": 2679,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1600-1-5V",
+          "options": {
+            "Memory": "DDR3 8GB 1600 1.5V"
+          },
+          "price": {
+            "amount": 2679,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1866-1-5V",
+          "options": {
+            "Memory": "DDR3 8GB 1866 1.5V"
+          },
+          "price": {
+            "amount": 2679,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1333-1-35V",
+          "options": {
+            "Memory": "DDR3 8GB 1333 1.35V"
+          },
+          "price": {
+            "amount": 2679,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-036-DDR3-8GB-1866-1-35V",
+          "options": {
+            "Memory": "DDR3 8GB 1866 1.35V"
+          },
+          "price": {
+            "amount": 2679,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-037",
+      "slug": "kingston-ram-ddr3-4gb-8gb-1066-1333-1600",
+      "name": "Kingston RAM DDR3 4GB 8GB 1066/1333/1600/1866MHz DDR4 16GB 2133/2400/2666/3200MHz Desktop Memory Non-ECC",
+      "shortDescription": "Kingston RAM DDR3 4GB 8GB 1066/1333/1600/1866MHz DDR4 16GB 2133/2400/2666/3200MHz Desktop Memory Non-ECC",
+      "description": "RGB: No. Cooling Fin: No. Type: DDR3/DDR4 DIMM. Application: Desktop. Brand Name: Kingston",
+      "price": {
+        "amount": 1309,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-037/1.jpg",
+          "alt": "Kingston RAM DDR3 4GB 8GB 1066/1333/1600/1866MHz DDR4 16GB 2133/2400/2666/3200MH"
+        },
+        {
+          "src": "/products/GG-037/2.png",
+          "alt": "Kingston RAM DDR3 4GB 8GB 1066/1333/1600/1866MHz DDR4 16GB 2 - view 2"
+        },
+        {
+          "src": "/products/GG-037/3.png",
+          "alt": "Kingston RAM DDR3 4GB 8GB 1066/1333/1600/1866MHz DDR4 16GB 2 - view 3"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "Kingston",
+      "options": [
+        {
+          "type": "Memory",
+          "values": [
+            "4GB DDR3 1333MHz",
+            "4GB DDR3 1866MHz",
+            "4GB DDR3L 1333MHz",
+            "4GB DDR3 1066MHz",
+            "4GB DDR3 1600MHz",
+            "4GB DDR3L 1600MHz",
+            "8GB DDR3 1600MHz",
+            "8GB DDR3 1066MHz",
+            "8GB DDR3 1866MHz",
+            "8GB DDR3L 1333MHz",
+            "8GB DDR3L 1600MHz",
+            "8GB DDR3 1333MHz"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-037-4GB-DDR3-1333MHZ",
+          "options": {
+            "Memory": "4GB DDR3 1333MHz"
+          },
+          "price": {
+            "amount": 1309,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-4GB-DDR3-1866MHZ",
+          "options": {
+            "Memory": "4GB DDR3 1866MHz"
+          },
+          "price": {
+            "amount": 1319,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-4GB-DDR3L-1333MHZ",
+          "options": {
+            "Memory": "4GB DDR3L 1333MHz"
+          },
+          "price": {
+            "amount": 1319,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-4GB-DDR3-1066MHZ",
+          "options": {
+            "Memory": "4GB DDR3 1066MHz"
+          },
+          "price": {
+            "amount": 1329,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-4GB-DDR3-1600MHZ",
+          "options": {
+            "Memory": "4GB DDR3 1600MHz"
+          },
+          "price": {
+            "amount": 1329,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-4GB-DDR3L-1600MHZ",
+          "options": {
+            "Memory": "4GB DDR3L 1600MHz"
+          },
+          "price": {
+            "amount": 1329,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3-1600MHZ",
+          "options": {
+            "Memory": "8GB DDR3 1600MHz"
+          },
+          "price": {
+            "amount": 2159,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3-1066MHZ",
+          "options": {
+            "Memory": "8GB DDR3 1066MHz"
+          },
+          "price": {
+            "amount": 2169,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3-1866MHZ",
+          "options": {
+            "Memory": "8GB DDR3 1866MHz"
+          },
+          "price": {
+            "amount": 2169,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3L-1333MHZ",
+          "options": {
+            "Memory": "8GB DDR3L 1333MHz"
+          },
+          "price": {
+            "amount": 2169,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3L-1600MHZ",
+          "options": {
+            "Memory": "8GB DDR3L 1600MHz"
+          },
+          "price": {
+            "amount": 2169,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-037-8GB-DDR3-1333MHZ",
+          "options": {
+            "Memory": "8GB DDR3 1333MHz"
+          },
+          "price": {
+            "amount": 2179,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-038",
+      "slug": "samsung-desktop-ddr2-dimm-ram-2gb-800mhz-667mhz",
+      "name": "SAMSUNG Desktop DDR2 DIMM RAM 2GB 800MHz/667MHz High Performance PC Memory PC2-5300 PC2-6400",
+      "shortDescription": "SAMSUNG Desktop DDR2 DIMM RAM 2GB 800MHz/667MHz High Performance PC Memory PC2-5300 PC2-6400",
+      "description": "RGB: No. Cooling Fin: No. Type: DDR2 DIMM. Application: Desktop. Brand Name: SAMSUNG",
+      "price": {
+        "amount": 899,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-038/2.jpg",
+          "alt": "SAMSUNG Desktop DDR2 DIMM RAM 2GB 800MHz/667MHz High Perform - view 2"
+        },
+        {
+          "src": "/products/GG-038/3.jpg",
+          "alt": "SAMSUNG Desktop DDR2 DIMM RAM 2GB 800MHz/667MHz High Perform - view 3"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SAMSUNG",
+      "options": [
+        {
+          "type": "Kit",
+          "values": [
+            "1x DDR2 2GB 667MHz",
+            "1x DDR2 2GB 800MHz",
+            "2x DDR2 2GB 800MHz",
+            "4x DDR2 2GB 800MHz"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku": "GG-038-1X-DDR2-2GB-667MHZ",
+          "options": {
+            "Kit": "1x DDR2 2GB 667MHz"
+          },
+          "price": {
+            "amount": 899,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-038-1X-DDR2-2GB-800MHZ",
+          "options": {
+            "Kit": "1x DDR2 2GB 800MHz"
+          },
+          "price": {
+            "amount": 909,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-038-2X-DDR2-2GB-800MHZ",
+          "options": {
+            "Kit": "2x DDR2 2GB 800MHz"
+          },
+          "price": {
+            "amount": 1819,
+            "currency": "EUR"
+          }
+        },
+        {
+          "sku": "GG-038-4X-DDR2-2GB-800MHZ",
+          "options": {
+            "Kit": "4x DDR2 2GB 800MHz"
+          },
+          "price": {
+            "amount": 3069,
+            "currency": "EUR"
+          }
+        }
+      ]
+    },
+    {
+      "sku": "GG-039",
+      "slug": "sk-hynix-server-memory-4gb-4rx8-ddr2-667mhz",
+      "name": "SK Hynix Server Memory 4GB 4RX8 DDR2 667MHz PC2-5300F FBD ECC FB-DIMM RAM",
+      "shortDescription": "SK Hynix Server Memory 4GB 4RX8 DDR2 667MHz PC2-5300F FBD ECC FB-DIMM RAM",
+      "description": "RGB: No. CL: 5 (5-5-5-15). Cooling Fin: Yes. Memory Voltage: 1.8V. Interface Type: 240pin. Memory Frequency: 667 MHz. Type: DDR2 FB-DIMM ECC. Application: Server. Brand Name: SK Hynix",
+      "price": {
+        "amount": 2039,
+        "currency": "EUR"
+      },
+      "images": [
+        {
+          "src": "/products/GG-039/1.jpg",
+          "alt": "SK Hynix Server Memory 4GB 4RX8 DDR2 667MHz PC2-5300F FBD ECC FB-DIMM RAM"
+        }
+      ],
+      "category": "memory",
+      "tags": [
+        "aliexpress-dropship"
+      ],
+      "stock": {
+        "tracked": false
+      },
+      "brand": "SK Hynix"
+    }
+  ]
+}
